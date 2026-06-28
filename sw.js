@@ -3,7 +3,7 @@
 // Push notifications handle karta hai
 // =============================================
 
-const CACHE_NAME = 'rk-admin-v2';
+const CACHE_NAME = 'rk-admin-v3';
 const STATIC_ASSETS = [
   './',
   './index.html'
